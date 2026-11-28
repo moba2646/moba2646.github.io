@@ -251,6 +251,37 @@
             color: var(--color-accent);
         }
 
+        /* ------------------------- LAB POLICIES ------------------------- */
+        .policiesHero {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            object-fit: cover;
+            /* padding-top: var(--spacing-md); */
+            /* border: solid 2rem #DF1645; */
+            margin-top: var(--spacing-md);
+        }
+
+        .batemanGif {
+            display: flex;
+            flex-wrap: wrap;
+            width: 40%;
+            justify-content: space-between;
+        }
+
+        .rules {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+        }
+
+        .beCool {
+
+        }
+
+
+
         /* ------------------------- FOOTER ------------------------- */
         .footer {
             background-color: var(--color-primary);
