@@ -81,7 +81,7 @@
         /* ADDED */
         p {
             font-family: var(--font-secondary);
-            font-size: 1rem;
+            font-size: 1.5rem;
 
         }
         /*  */
@@ -300,6 +300,118 @@
             justify-content: space-between;
         }
 
+        /* ------------------------- TOOLS ------------------------- */
+        .toolsHero {
+            background-color: #38761d;
+            justify-content: center;
+            padding-top: 10px;
+            padding-left: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        .toolsTitle {
+            color: white;
+        }
+
+        .toolsLabels {
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            justify-content: center;
+            align-items: center;
+            border-bottom: solid #38761d;
+            border-top: solid #38761d;
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        .greenStrong1 {
+            color: #38761d;
+            font-size: 1.5rem;
+        }
+
+        .greenStrong2 {
+            color: #00ff00;
+            font-size: 1.5rem;
+        }
+
+        .toolsLabel1 {
+            
+        }
+
+        .toolsAndTalent {
+            display: flex;
+            /* align-items: flex-start; */
+            gap: 2rem;
+            border-bottom: solid #38761d;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+
+        }
+
+        /* .toolsMain {
+            display: flex;
+            flex-wrap: wrap;
+        } */
+
+        .toolsAndTalent img {
+            width: 40%;
+            flex-shrink: 0;
+            object-fit: cover;
+        }
+
+        .toolsAndTalentText{
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem  ;
+        }
+
+        .toolsAndTalentTitle {
+            color: #38761d;
+            font-size: 2rem;
+            padding-left: 2rem;
+            /* margin-bottom: 0; */
+        }
+
+        .toolsAndTalentP, .toolsAndTalentP2 {
+            font-size: 1.5rem;
+        }
+
+
+        .toolsGenEquip {
+            /* display: flex; */
+            /* flex-wrap: wrap; */
+            border-bottom: solid #38761d;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        .toolsGenEquipTitle {
+            color: #38761d;
+            font-size: 2rem;
+            padding-bottom: 2rem;
+
+        }
+
+        .toolsList {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .toolsList li {
+            /* display: flex; */
+            /* flex-direction: row; */
+            font-family: var(--font-secondary);
+            font-size: 1.5rem;
+            margin-left: 2rem;
+            margin-right: 2rem;
+        }
+
+
+
+
+
 
 
         /* ------------------------- FOOTER ------------------------- */
@@ -314,3 +426,91 @@
             padding: 0.5rem;
         }
         /* -------------------------  ------------------------- */
+
+
+        /* ------------------------- MEDIA QUERY / RESPONSIVE DESIGN  ------------------------- */
+
+        @media (max-width: 700px){
+            /* BASIC ELEMS */
+            body {
+                padding: var(--spacing-md);
+            }
+
+            h1 {
+                font-size: 2.25rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            h3 {
+                font-size: 1.25rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            .navbar {
+                flex-direction: column;
+                align-items: center;
+                gap: var(--spacing-sm);
+            }
+
+            .navList {
+                justify-content: center;
+                gap: 0.75rem;
+                margin-right: 0;
+            }
+
+            /* HOME PAGE */
+
+
+            /* TOOLS */
+            .toolsAndTalent {
+                flex-direction: column;
+            }
+
+            .toolsAndTalent img {
+                width: 100%;
+            }
+
+            .toolsAndTalent h2 {
+                text-align: center;
+                /* margin-right: 2rem; */
+                padding: 1rem;
+                border-bottom: solid #38761d;
+                border-top: solid #38761d;
+            }
+
+            .toolsAndTalentP, .toolsAndTalentP2 {
+                font-size: 1rem;
+            }
+
+            .toolsGenEquipTitle {
+                text-align: center;
+            }
+
+            .toolsList {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .toolsList li {
+                font-size: 1rem;
+            }
+
+            /* LAB POLICIES */
+            .labTitle {
+                font-size: 2rem;
+                text-align: center;
+                padding-top: 1rem;
+            }
+
+            .batemanGif {
+                width: 100%;
+            }
+
+            /* MISCHIEF MAKERS */
+        }
