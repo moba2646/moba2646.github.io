@@ -232,8 +232,8 @@
         }
 
         .hero img {
-            display: flex;
-            flex-wrap: wrap;
+            /* display: flex; */
+            /* flex-wrap: wrap; */
             width: 100%;
             object-fit: cover;
             /* padding-top: var(--spacing-md); */
@@ -241,14 +241,70 @@
             margin-top: var(--spacing-md);
         }
 
+        .intro p {
+            text-align: center;
+            border-bottom: solid var(--color-secondary);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
         .whoSection{
-            display: grid;
+            display: flex;
             align-items: center;
-            margin: 0.5rem;    
+            margin: 0.5rem;
+            gap: 2rem;
+            margin-bottom: 2rem; 
+            border-bottom: solid var(--color-secondary);
+            padding-bottom: 2rem;   
         }
 
         .whoTitle {
-            color: var(--color-accent);
+            color: var(--color-secondary);
+        }
+
+        .howSection {
+            display: flex;
+            align-items: center;
+            margin: 0.5rem;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: solid var(--color-secondary);
+            padding-bottom: 2rem;
+        }
+
+        .whenSection{
+            display: flex;
+            align-items: center;
+            margin: 0.5rem;
+            gap: 2rem;
+            margin-bottom: 2rem; 
+            border-bottom: solid var(--color-secondary);
+            padding-bottom: 2rem;   
+        }
+
+        .whatSection {
+            display: flex;
+            align-items: center;
+            margin: 0.5rem;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: solid var(--color-secondary);
+            padding-bottom: 2rem;
+        }
+
+        .whereSection {
+            display: flex;
+            align-items: center;
+            margin: 0.5rem;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: solid var(--color-secondary);
+            padding-bottom: 2rem;
+        }
+
+        .whereSection h3 {
+            font-family: var(--font-secondary);
+            font-size: 2.5rem;
         }
 
         /* ------------------------- LAB POLICIES ------------------------- */
@@ -270,23 +326,27 @@
         }
 
         .labRulesMain {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
+            display: grid;
+            grid-template-columns: 40% 1fr;
+            gap: 2rem;
+            align-items: start;
+            margin-top: 2rem;
         }
 
         .batemanGif {
-            display: flex;
-            flex-wrap: wrap;
-            width: 40%;
-            justify-content: space-between;
+            width: 100%;
+        }
+
+        .rulesText {
+            grid-column: 1 / -1;
         }
 
         .rules {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
+            text-align: center;
+        }
 
+        .beCool1 {
+            text-align: center;
         }
 
         .rulesList li {
@@ -294,10 +354,27 @@
             font-size: 1rem;
         }
 
-        .beCool {
+        .coolList {
             display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
+            flex-direction: column;
+            padding-left: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        .labPolicies {
+            border-top: solid #005FA3;
+            padding-top: 1rem;
+        }
+
+        .labPolicies h3 {
+            font-size: 2rem;
+            padding-left: 1rem;
+        }
+
+        .labPolicies li {
+            font-family: var(--font-secondary);
+            margin-left: 2rem;
+            padding-left: 1rem;
         }
 
         /* ------------------------- TOOLS ------------------------- */
@@ -465,6 +542,60 @@
             }
 
             /* HOME PAGE */
+            .heroTitle {
+                text-align: center;
+                font-size: 1.5rem;
+                padding-top: 1rem;
+            }
+
+            .whoSection img {
+                width: 100%;
+
+            }
+
+            .whoSection {
+                flex-direction: column-reverse;
+            }
+
+            .howSection {
+                flex-direction: column;
+            }
+
+            .howSection img {
+                width: 100%;
+            }
+
+            .whenSection {
+                flex-direction: column-reverse;
+            }
+
+            .whenSection img {
+                width: 100%;
+            }
+
+            .whatSection {
+                flex-direction: column;
+            }
+
+            .whatSection img {
+                width: 100%;
+            }
+
+            .whereSection {
+                flex-direction: column-reverse;
+            }
+
+            .map {
+                width: 100%;
+            }
+
+            /* .whereSection iframe {
+                width: 100%;
+            } */
+
+            .whereSection h3 {
+                font-size: 1.5rem;
+            }
 
 
             /* TOOLS */
@@ -479,8 +610,10 @@
             .toolsAndTalent h2 {
                 text-align: center;
                 /* margin-right: 2rem; */
-                padding: 1rem;
-                border-bottom: solid #38761d;
+                padding-top: 1rem;
+                padding-left: 1rem;
+                padding-right: 1rem;
+                /* border-bottom: solid #38761d; */
                 border-top: solid #38761d;
             }
 
@@ -510,6 +643,10 @@
 
             .batemanGif {
                 width: 100%;
+            }
+
+            .labRulesMain {
+                grid-template-columns: 1fr;
             }
 
             /* MISCHIEF MAKERS */
