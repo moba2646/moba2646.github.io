@@ -262,6 +262,19 @@
             margin-top: var(--spacing-md);
         }
 
+        .labTitle {
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 3rem;
+            justify-content: center;
+        }
+
+        .labRulesMain {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
         .batemanGif {
             display: flex;
             flex-wrap: wrap;
@@ -276,8 +289,15 @@
 
         }
 
-        .beCool {
+        .rulesList li {
+            font-family: var(--font-secondary);
+            font-size: 1rem;
+        }
 
+        .beCool {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
         }
 
 
