@@ -485,6 +485,49 @@
             margin-right: 2rem;
         }
 
+        /* ------------------------- BTU MISCHIEF MAKERS ------------------------- */
+
+        .membersGrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .memberCard {
+            display: grid;
+            grid-template-columns: 50% 1fr;
+            gap: var(--spacing-md);
+            align-items: start;
+            padding: var(--spacing-md);
+        }
+
+        .memberImg {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+        }
+
+        .memberName {
+            font-size: 1.25rem;
+        }
+
+        .memberEmail {
+            font-size: 1rem;
+            font-family: var(--font-secondary);
+        }
+
+        .memberTitle {
+            font-size: 1rem;
+        }
+        .memberSkills {
+            padding-left: 1.25rem;
+        }
+
+        .memberSkills li {
+            font-family: var(--font-secondary);
+            font-size: 1rem;
+        }
+
 
 
 
