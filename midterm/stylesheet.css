@@ -488,17 +488,20 @@
         /* ------------------------- BTU MISCHIEF MAKERS ------------------------- */
 
         .membersGrid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
+            display: flex;
+            flex-direction: column;
             gap: 2rem;
         }
 
         .memberCard {
             display: grid;
-            grid-template-columns: 50% 1fr;
+            grid-template-columns: 40% 1fr;
             gap: var(--spacing-md);
             align-items: start;
             padding: var(--spacing-md);
+            /* background-color: gray; */
+            border: 3px solid var(--color-accent);
+            border-radius: var(--radius-lg);
         }
 
         .memberImg {
@@ -508,19 +511,21 @@
         }
 
         .memberName {
-            font-size: 1.25rem;
+            font-size: 2rem;
         }
 
         .memberEmail {
-            font-size: 1rem;
+            font-size: 1.25rem;
             font-family: var(--font-secondary);
+            color: #39393A;
         }
 
         .memberTitle {
-            font-size: 1rem;
+            font-size: 1.5rem;
         }
         .memberSkills {
             padding-left: 1.25rem;
+            padding-top: 1rem;
         }
 
         .memberSkills li {
