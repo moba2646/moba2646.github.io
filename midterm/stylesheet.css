@@ -170,6 +170,11 @@ p {
 /* ------------------------- NEW CSS ------------------------- */
 
 /* ------------------------- NAV BAR ------------------------- */
+
+.btuLogo {
+  display: block;
+  height: 10%;
+}
 .header {
   background-color: var(--color-primary);
   position: sticky;
@@ -181,11 +186,18 @@ p {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  font-family: var(--font-primary);
+  align-items: center;          /* vertically centers the brand and the links */
+  gap: var(--spacing-md);
   width: 100%;
-  padding: var(--spacing-lg);
-  align-content: center;
-  margin-bottom: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-family: var(--font-primary);
+}
+
+.atlasBranding {
+  display: flex;
+  align-items: center;          /* lines the logo up with the text */
+  gap: var(--spacing-sm);
+  text-decoration: none;
 }
 
 .atlasHome {
@@ -220,7 +232,11 @@ p {
 }
 
 .navList a:hover {
-  color: #e9d758;
+  color: var(--color-highlight);
+}
+
+.atlasBranding:hover .atlasName {
+  color: var(--color-highlight);
 }
 
 /* ------------------------- HOME PAGE ------------------------- */
@@ -515,8 +531,78 @@ p {
 
 /* ------------------------- BTU MISCHIEF MAKERS ------------------------- */
 
+.mmHero {
+  position: relative;
+  display: block;
+  margin-top: var(--spacing-md);
+  margin-bottom: 2rem;
+}
+
+.mmHeroImg {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  margin-top: var(--spacing-md);
+}
+
+.mmTitle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  /* font-size: 2rem; */
+  /* text-align: center; */
+  /* color: var(--color-accent); */
+  background-color: rgb(255 255 255 / 0.75);
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.1rem;
+  padding-right: 0.1rem;
+  border-radius: var(--radius-lg);
+
+}
+
+.mmSubTitle {
+  text-align: center;
+  /* padding-top: 2rem; */
+}
+
+.mmText1 {
+  font-size: 1.25rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  text-align: justify;
+}
+
+.mmText2 {
+  font-size: 1.25rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  padding-top: 2rem;
+  text-align: justify;
+}
+
+.mmText2Strong {
+  font-weight: 800;
+}
+
+
 .mmTitle {
   font-size: 3rem;
+  text-align: center;
+}
+
+.fallStaff {
+  text-align: center;
+  border-bottom: solid;
+  border-top: solid;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-style: italic;
+  color: var(--color-accent);
 }
 
 .membersGrid {
@@ -554,6 +640,7 @@ p {
 
 .memberTitle {
   font-size: 1.2rem;
+  margin-bottom: 0.75rem;
 }
 
 .memberEmail {
@@ -567,6 +654,50 @@ p {
 .memberSkills li {
   font-family: var(--font-secondary);
   font-size: 1rem;
+}
+
+.volunteerMembersTitle {
+  text-align: center;
+  border-bottom: solid;
+  border-top: solid;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+/*------------------------- MM Extras ------------------------- */
+.KetPrinting {
+  color: #9900ff;
+}
+
+.TerriExtra {
+  font-size: 1.25rem;
+}
+
+.leoLink {
+  /* text-decoration: none; */
+  font-weight: 400;
+  color: var(--color-accent);
+}
+
+.mmLinkedIn a {
+  font-size: 0.95rem;
+  color: #39393a;
+  /* text-decoration: none; */
+}
+
+.mischiefExtras {
+  font-size: 1.25rem;
+  padding-bottom: 0.5rem;
+  font-style: italic;
+}
+
+.mischiefExtras2 {
+  font-size: 1.25rem;
+  padding-top: 1rem;
 }
 
 /* ------------------------- FOOTER ------------------------- */
@@ -618,8 +749,16 @@ p {
     margin-right: 0;
   }
 
+  .atlasBranding {
+    padding-bottom: var(--spacing-xs);
+  }
+
+  .btuLogo {
+    /* height: 30%; */
+  }
+
   .atlasName {
-    font-size: smaller;
+    font-size: 1rem;
     border-bottom: solid #df1645;
   }
 
@@ -749,6 +888,20 @@ p {
   }
 
   /* MISCHIEF MAKERS */
+
+  .mmTitle {
+    font-size: 1.25rem;
+  }
+
+  .mmSub p {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .mmText2Strong {
+    font-size: 1.25rem;
+    text-align: center;
+  }
   .membersGrid {
     gap: var(--spacing-lg);
   }
