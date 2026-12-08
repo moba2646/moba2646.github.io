@@ -27,6 +27,13 @@
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
+
+  /* Font Sizing Fix */
+  --fs-h1: 3rem;
+  --fs-h2: 2rem;
+  --fs-h3: 1.5rem;
+  --fs-body: 1.25rem;
+  --fs-small: 0.95rem;
 }
 
 * {
@@ -55,7 +62,7 @@ main {
 
 /* Typography Styles */
 h1 {
-  font-size: 4rem;
+  font-size: var(--fs-h1);
   font-weight: 700;
   margin-bottom: var(--spacing-md);
   color: var(--color-primary);
@@ -64,7 +71,7 @@ h1 {
 
 h2 {
   font-family: var(--font-primary);
-  font-size: 2.5rem;
+  font-size: var(--fs-h2);
   font-weight: 300;
   margin-bottom: var(--spacing-md);
   color: var(--color-secondary);
@@ -72,7 +79,7 @@ h2 {
 }
 
 h3 {
-  font-size: 1.5rem;
+  font-size: var(--fs-h3);
   font-weight: 500;
   margin-bottom: var(--spacing-sm);
   color: var(--color-accent);
@@ -81,19 +88,19 @@ h3 {
 /* ADDED */
 p {
   font-family: var(--font-secondary);
-  font-size: 1.5rem;
+  font-size: var(--fs-body);
 }
 /*  */
 
 .body-text {
   font-family: var(--font-secondary);
-  font-size: 1rem;
+  font-size: var(--fs-body);
   margin-bottom: var(--spacing-md);
 }
 
 .small-text {
   font-family: var(--font-secondary);
-  font-size: 0.75rem;
+  font-size: var(--fs-small);
   color: color-mix(in srgb, var(--color-text-dark) 70%, transparent);
 }
 
@@ -219,7 +226,7 @@ p {
   text-decoration: none;
   font-family: var(--font-primary);
   margin-left: 0.5rem;
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
 }
 
 .navList {
@@ -233,7 +240,7 @@ p {
 .navList a {
   color: white;
   text-decoration: none;
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
 
 }
 
@@ -275,7 +282,7 @@ p {
   /* padding-right: 10rem; */
   position: absolute;
   top: 40%;
-  left: 15%;
+  left: 25%;
   background-color: rgb(0 0 0 / 0.5);
   border-radius: var(--radius-md);
 }
@@ -357,7 +364,7 @@ p {
 
 .whereSection h3 {
   font-family: var(--font-secondary);
-  font-size: 2.5rem;
+  font-size: var(--fs-h3);
 }
 
 /* ------------------------- LAB POLICIES ------------------------- */
@@ -374,7 +381,6 @@ p {
 .labTitle {
   display: flex;
   flex-wrap: wrap;
-  font-size: 3rem;
   justify-content: center;
 }
 
@@ -404,7 +410,7 @@ p {
 
 .rulesList li {
   font-family: var(--font-secondary);
-  font-size: 1rem;
+  font-size: var(--fs-body);
 }
 
 .coolList {
@@ -420,7 +426,7 @@ p {
 }
 
 .labPolicies h3 {
-  font-size: 2rem;
+  font-size: var(--fs-h2);
   padding-left: 1rem;
 }
 
@@ -428,6 +434,7 @@ p {
   font-family: var(--font-secondary);
   margin-left: 2rem;
   padding-left: 1rem;
+  font-size: var(--fs-body);
 }
 
 /* ------------------------- TOOLS ------------------------- */
@@ -456,15 +463,12 @@ p {
 
 .greenStrong1 {
   color: #38761d;
-  font-size: 1.5rem;
+  font-size: var(--fs-h3)
 }
 
 .greenStrong2 {
   color: #00ff00;
-  font-size: 1.5rem;
-}
-
-.toolsLabel1 {
+  font-size: var(--fs-h3);
 }
 
 .toolsAndTalent {
@@ -496,14 +500,14 @@ p {
 
 .toolsAndTalentTitle {
   color: #38761d;
-  font-size: 2rem;
+  font-size: var(--fs-h2);
   padding-left: 2rem;
   /* margin-bottom: 0; */
 }
 
 .toolsAndTalentP,
 .toolsAndTalentP2 {
-  font-size: 1.5rem;
+  font-size: var(--fs-body);
 }
 
 .toolsGenEquip {
@@ -516,7 +520,7 @@ p {
 
 .toolsGenEquipTitle {
   color: #38761d;
-  font-size: 2rem;
+  font-size: var(--fs-h2);
   padding-bottom: 2rem;
 }
 
@@ -530,7 +534,7 @@ p {
   /* display: flex; */
   /* flex-direction: row; */
   font-family: var(--font-secondary);
-  font-size: 1.5rem;
+  font-size: var(--fs-body);
   margin-left: 2rem;
   margin-right: 2rem;
 }
@@ -575,14 +579,14 @@ p {
 }
 
 .mmText1 {
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
   margin-left: 1rem;
   margin-right: 1rem;
   text-align: justify;
 }
 
 .mmText2 {
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
   margin-left: 1rem;
   margin-right: 1rem;
   padding-top: 2rem;
@@ -595,7 +599,7 @@ p {
 
 
 .mmTitle {
-  font-size: 3rem;
+  font-size: var(--fs-h1);
   text-align: center;
 }
 
@@ -638,7 +642,7 @@ p {
 }
 
 .memberName {
-  font-size: 2rem;
+  font-size: var(--fs-h2);
 }
 
 .memberEmail {
@@ -648,12 +652,12 @@ p {
 }
 
 .memberTitle {
-  font-size: 1.2rem;
+  font-size: var(--fs-h3);
   margin-bottom: 0.75rem;
 }
 
 .memberEmail {
-  font-size: 0.95rem;
+  font-size: var(--fs-small);
 }
 .memberSkills {
   padding-left: 1.25rem;
@@ -662,7 +666,7 @@ p {
 
 .memberSkills li {
   font-family: var(--font-secondary);
-  font-size: 1rem;
+  font-size: var(--fs-body);
 }
 
 .volunteerMembersTitle {
@@ -683,7 +687,7 @@ p {
 }
 
 .TerriExtra {
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
 }
 
 .leoLink {
@@ -693,19 +697,19 @@ p {
 }
 
 .mmLinkedIn a {
-  font-size: 0.95rem;
+  font-size: var(--fs-small);
   color: #39393a;
   /* text-decoration: none; */
 }
 
 .mischiefExtras {
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
   padding-bottom: 0.5rem;
   font-style: italic;
 }
 
 .mischiefExtras2 {
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
   padding-top: 1rem;
 }
 
@@ -782,14 +786,8 @@ p {
     padding-top: 1rem;
   }
 
-  .hero {
-  }
-
   .blowThingsUp h1 {
     font-size: 1.25rem;
-  }
-
-  .blowThingsUp {
   }
 
   .intro {
