@@ -183,6 +183,7 @@ p {
 .header {
   background-color: var(--color-primary);
   position: sticky;
+  top: 0;
   width: 100%;
   z-index: 1000;
 }
